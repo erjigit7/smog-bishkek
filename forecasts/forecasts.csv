@@ -34,3 +34,4 @@ issued_at_utc,run_date,target_date,data_until_utc,status,p_raw,p_calibrated,risk
 2026-12-03T03:07,2026-12-03,2026-12-04,2026-12-02T23:00:00,no forecast: fewer than 2 sensors at the data cutoff,,,,,,,,0,2022+2023+2024+2025,,,,,
 2026-12-04T04:48,2026-12-04,2026-12-05,2026-12-03T23:00:00,ok,0.713,0.52,medium,1,39,unhealthy_sensitive,29.5,6,2022+2023+2024+2025,,,,,
 2026-12-05T12:37,2026-12-05,2026-12-06,2026-12-04T23:00:00,ok,0.832,0.57,medium,1,33,moderate,27.2,5,2022+2023+2024+2025,,,,,
+2026-12-06T12:37,2026-12-06,2026-12-07,,no forecast: data source unavailable (<urlopen error [Errno 101] Network is unreachable>),,,,,,,,,2022+2023+2024+2025,,,,,
