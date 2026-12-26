@@ -54,3 +54,4 @@ issued_at_utc,run_date,target_date,data_until_utc,status,p_raw,p_calibrated,risk
 2026-12-23T10:54,2026-12-23,2026-12-24,2026-12-22T23:00:00,ok,0.959,0.83,high,1,54,unhealthy_sensitive,12.9,3,2022+2023+2024+2025,13,84,1,,
 2026-12-24T10:55,2026-12-24,2026-12-25,,no forecast: data source unavailable (<urlopen error [Errno 104] Connection reset by peer>),,,,,,,,,2022+2023+2024+2025,,,,,
 2026-12-25T11:05,2026-12-25,2026-12-26,2026-12-24T23:00:00,ok,0.993,1.0,high,1,105,unhealthy,96.0,5,2022+2023+2024+2025,,,,,
+2026-12-26T10:36,2026-12-26,2026-12-27,2026-12-25T23:00:00,ok,0.974,0.93,high,1,91,unhealthy,134.9,4,2022+2023+2024+2025,,,,,
